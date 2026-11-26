@@ -13,7 +13,7 @@ Anything left out is listed below.
 - `FAQ.dc.html`
 - `Footer.dc.html`
 - `Header.dc.html`
-- `Main.dc.html`
+- `index.html`
 - `Payment.dc.html`
 - `ServiceBattery.dc.html`
 - `ServiceFuel.dc.html`
@@ -35,7 +35,7 @@ file or an imported component, because those files link to `assets/` from a diff
 
 ## Viewing
 
-The pages are plain static HTML: open `Main.dc.html` (the homepage) directly in a browser, or serve the folder with any static web server. `Header.dc.html` and `Footer.dc.html` are the source copies of the shared header and footer, which are pasted into each page — if you change them, update the pages too.
+The pages are plain static HTML: open `index.html` (the homepage) directly in a browser, or serve the folder with any static web server. `Header.dc.html` and `Footer.dc.html` are the source copies of the shared header and footer, which are pasted into each page — if you change them, update the pages too.
 
 ## Left out of this export
 
