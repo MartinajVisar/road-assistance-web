@@ -1,0 +1,161 @@
+{
+  "artboards": [
+    {
+      "file": "Header.dc.html",
+      "x": 6080,
+      "y": 0,
+      "w": 1440,
+      "h": 75,
+      "title": "Component — Header"
+    },
+    {
+      "file": "Footer.dc.html",
+      "x": 6080,
+      "y": 195,
+      "w": 1440,
+      "h": 330,
+      "title": "Component — Footer"
+    },
+    {
+      "file": "Main.dc.html",
+      "x": 0,
+      "y": 0,
+      "w": 1440,
+      "h": 5600,
+      "title": "Homepage",
+      "expand": "fill"
+    },
+    {
+      "file": "Booking.dc.html",
+      "x": 1520,
+      "y": 0,
+      "w": 1440,
+      "h": 1500,
+      "title": "Booking — Step 1: Service",
+      "expand": "fill",
+      "is_interactive": true
+    },
+    {
+      "file": "Payment.dc.html",
+      "x": 3040,
+      "y": 0,
+      "w": 1440,
+      "h": 1500,
+      "title": "Booking — Step 5: Price & Payment",
+      "expand": "fill"
+    },
+    {
+      "file": "Confirmation.dc.html",
+      "x": 4560,
+      "y": 0,
+      "w": 1440,
+      "h": 1700,
+      "title": "Booking — Step 6: Confirmation",
+      "expand": "fill"
+    },
+    {
+      "file": "Services.dc.html",
+      "x": 0,
+      "y": 6100,
+      "w": 1440,
+      "h": 1900,
+      "title": "Our Services",
+      "expand": "fill"
+    },
+    {
+      "file": "ServiceTyre.dc.html",
+      "x": 1520,
+      "y": 6100,
+      "w": 1440,
+      "h": 3000,
+      "title": "Service — Mobile Tyre Fitting",
+      "expand": "fill"
+    },
+    {
+      "file": "ServiceJumpStart.dc.html",
+      "x": 3040,
+      "y": 6100,
+      "w": 1440,
+      "h": 3000,
+      "title": "Service — Jump Start",
+      "expand": "fill"
+    },
+    {
+      "file": "ServiceFuel.dc.html",
+      "x": 4560,
+      "y": 6100,
+      "w": 1440,
+      "h": 3000,
+      "title": "Service — Fuel Delivery",
+      "expand": "fill"
+    },
+    {
+      "file": "ServiceBattery.dc.html",
+      "x": 6080,
+      "y": 6100,
+      "w": 1440,
+      "h": 3000,
+      "title": "Service — Battery Replacement",
+      "expand": "fill"
+    },
+    {
+      "file": "Areas.dc.html",
+      "x": 7600,
+      "y": 6100,
+      "w": 1440,
+      "h": 2500,
+      "title": "Areas We Cover",
+      "expand": "fill"
+    },
+    {
+      "file": "About.dc.html",
+      "x": 9120,
+      "y": 6100,
+      "w": 1440,
+      "h": 3500,
+      "title": "About Us",
+      "expand": "fill"
+    },
+    {
+      "file": "FAQ.dc.html",
+      "x": 10640,
+      "y": 6100,
+      "w": 1440,
+      "h": 3100,
+      "title": "FAQs",
+      "expand": "fill"
+    },
+    {
+      "file": "Contact.dc.html",
+      "x": 12160,
+      "y": 6100,
+      "w": 1440,
+      "h": 1700,
+      "title": "Contact Us",
+      "expand": "fill"
+    }
+  ],
+  "annotations": [
+    {
+      "id": "mockup",
+      "x": 0,
+      "y": -420,
+      "w": 240,
+      "maxW": 7520,
+      "text": "Roadside Assistance — simple website mockup",
+      "kind": "title1"
+    },
+    {
+      "id": "pages",
+      "x": 0,
+      "y": 5800,
+      "w": 240,
+      "maxW": 8000,
+      "text": "Site pages",
+      "kind": "title1"
+    }
+  ],
+  "launch": {
+    "view": "canvas"
+  }
+}
